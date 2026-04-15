@@ -1,3 +1,4 @@
 db/
 logfile
 .direnv/
+.envrc
