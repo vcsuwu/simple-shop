@@ -18,11 +18,13 @@
       pkgs.mkShell {
         packages = with pkgs; [
           postgresql
+          nodejs
         ];
 
         shellHook = ''
           export PGDATA="$PWD/db"
           export PGHOST="$PGDATA"
+          export PGDATABASE="initial"
           echo "hola"
           if ! [[ -d ./db ]]; then
             echo "creating database cluster..."
