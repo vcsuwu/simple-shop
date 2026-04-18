@@ -1,0 +1,53 @@
+html * {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+main {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 700px) {
+  header {
+    display: none;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  header * {
+    background-color: inherit;
+  }
+  .mobile-nav {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+  }
+  .unhide {
+    display: block;
+    animation: fade-in 0.7s ease-in forwards;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    display: none;
+    opacity: 0;
+  }
+  to {
+    display: block;
+    opacity: 1;
+  }
+}

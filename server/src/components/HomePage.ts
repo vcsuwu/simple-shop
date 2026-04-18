@@ -9,7 +9,7 @@ const HomePage: Component<undefined> = async () => {
   let data = ``
   users.forEach(element => data += `<li> Prod: ${element.name}: ${element.price}</li>`)
   let opts: LayoutArgs = {
-    content: "Nigga",
+    content: "Im so sorry :(",
     title: "hello"
   }
   return Layout(opts)
